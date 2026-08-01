@@ -1,0 +1,90 @@
+[
+  {
+    "id": "p1",
+    "userId": "u1",
+    "userName": "Alex Rivera",
+    "planId": "m2",
+    "planName": "Premium",
+    "amount": 89,
+    "status": "paid",
+    "date": "2026-07-01",
+    "method": "Card"
+  },
+  {
+    "id": "p2",
+    "userId": "u2",
+    "userName": "Jordan Blake",
+    "planId": "m1",
+    "planName": "Basic",
+    "amount": 49,
+    "status": "paid",
+    "date": "2026-07-03",
+    "method": "PayPal"
+  },
+  {
+    "id": "p3",
+    "userId": "u3",
+    "userName": "Sam Chen",
+    "planId": "m3",
+    "planName": "Elite",
+    "amount": 149,
+    "status": "paid",
+    "date": "2026-07-05",
+    "method": "Card"
+  },
+  {
+    "id": "p4",
+    "userId": "u4",
+    "userName": "Taylor Brooks",
+    "planId": "m2",
+    "planName": "Premium",
+    "amount": 89,
+    "status": "failed",
+    "date": "2026-07-08",
+    "method": "Card"
+  },
+  {
+    "id": "p5",
+    "userId": "u7",
+    "userName": "Casey Dunn",
+    "planId": "m3",
+    "planName": "Elite",
+    "amount": 149,
+    "status": "paid",
+    "date": "2026-07-10",
+    "method": "Bank Transfer"
+  },
+  {
+    "id": "p6",
+    "userId": "u8",
+    "userName": "Riley Quinn",
+    "planId": "m2",
+    "planName": "Premium",
+    "amount": 89,
+    "status": "pending",
+    "date": "2026-07-15",
+    "method": "Card"
+  },
+  {
+    "id": "p7",
+    "userId": "u1",
+    "userName": "Alex Rivera",
+    "planId": "m2",
+    "planName": "Premium",
+    "amount": 89,
+    "status": "paid",
+    "date": "2026-06-01",
+    "method": "Card"
+  },
+  {
+    "id": "p8",
+    "userId": "u6",
+    "userName": "Morgan Lee",
+    "planId": "m1",
+    "planName": "Basic",
+    "amount": 49,
+    "status": "pending",
+    "date": "2026-07-20",
+    "method": "Card"
+  }
+]

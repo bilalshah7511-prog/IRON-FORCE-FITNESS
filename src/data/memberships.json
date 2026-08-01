@@ -1,0 +1,65 @@
+[
+  {
+    "id": "m1",
+    "name": "Basic",
+    "price": 49,
+    "duration": "month",
+    "features": [
+      "Gym floor access",
+      "Locker room",
+      "2 group classes / week",
+      "Mobile app tracking"
+    ],
+    "popular": false,
+    "benefits": [
+      "Off-peak access",
+      "Basic nutrition guide",
+      "Community challenges"
+    ],
+    "color": "#6B7280"
+  },
+  {
+    "id": "m2",
+    "name": "Premium",
+    "price": 89,
+    "duration": "month",
+    "features": [
+      "Unlimited gym access",
+      "All group classes",
+      "1 PT session / month",
+      "Sauna & recovery zone",
+      "Priority booking"
+    ],
+    "popular": true,
+    "benefits": [
+      "Personalized plan",
+      "Progress analytics",
+      "Guest pass (2/month)",
+      "Nutrition coaching"
+    ],
+    "color": "#E50914"
+  },
+  {
+    "id": "m3",
+    "name": "Elite",
+    "price": 149,
+    "duration": "month",
+    "features": [
+      "24/7 VIP access",
+      "Unlimited PT sessions",
+      "Custom meal planning",
+      "Recovery suite",
+      "Competition coaching",
+      "Private locker"
+    ],
+    "popular": false,
+    "benefits": [
+      "Dedicated coach",
+      "Body composition scans",
+      "Unlimited guests",
+      "Merch kit included",
+      "Event priority"
+    ],
+    "color": "#A3FF12"
+  }
+]

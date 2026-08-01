@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "title": "IRON FORCE FITNESS",
+    "description": "Premium fitness gym and membership platform. Transform your body with elite trainers, programs, and facilities.",
+    "keywords": "gym, fitness, membership, workout, personal training, Iron Force"
+  },
+  "brand": {
+    "name": "IRON FORCE",
+    "tagline": "FITNESS"
+  },
+  "nav": {
+    "home": "Inicio",
+    "programs": "Programas",
+    "trainers": "Entrenadores",
+    "membership": "Membresia",
+    "gallery": "Galeria",
+    "about": "Nosotros",
+    "dashboard": "Panel",
+    "admin": "Admin",
+    "login": "Entrar",
+    "register": "Unirse",
+    "logout": "Salir"
+  },
+  "language": {
+    "select": "Select language"
+  },
+  "hero": {
+    "title": "Transforma Tu Cuerpo",
+    "subtitle": "Forja fuerza elite con coaching premium, instalaciones de clase mundial y programas con resultados reales.",
+    "join": "Unirse a Membresia",
+    "trial": "Comenzar Prueba Gratis",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "Sobre Iron Force",
+    "subtitle": "A premium training destination engineered for athletes who demand excellence.",
+    "p1": "Iron Force Fitness is more than a gym — it is a performance system. From strength floors to recovery suites, every detail is designed to push you further.",
+    "p2": "Our coaches blend science, discipline, and motivation to help members unlock lasting transformations.",
+    "years": "Years Experience",
+    "members": "Active Members",
+    "trainers": "Elite Trainers",
+    "programs": "Programs"
+  },
+  "why": {
+    "title": "Por Que Elegirnos",
+    "subtitle": "Premium standards. Measurable results. Relentless support.",
+    "items": {
+      "equipment": {
+        "title": "Elite Equipment",
+        "desc": "Commercial-grade machines and free weights calibrated for serious training."
+      },
+      "coaches": {
+        "title": "Pro Coaches",
+        "desc": "Certified trainers with competition and transformation experience."
+      },
+      "community": {
+        "title": "Strong Community",
+        "desc": "Train alongside driven members who keep you accountable."
+      },
+      "results": {
+        "title": "Proven Results",
+        "desc": "Structured programs with progress tracking and body composition insights."
+      }
+    }
+  },
+  "programs": {
+    "title": "Programas de Fitness",
+    "subtitle": "Choose a path engineered for your goals.",
+    "viewAll": "View All Programs",
+    "details": "Program Details",
+    "duration": "Duration",
+    "level": "Level",
+    "trainer": "Trainer",
+    "calories": "Calories",
+    "sessions": "Sessions",
+    "search": "Search programs...",
+    "filterCategory": "Category",
+    "filterLevel": "Level",
+    "all": "All",
+    "favorite": "Favorite",
+    "favorites": "Favorites",
+    "noResults": "No programs found."
+  },
+  "trainers": {
+    "title": "Entrenadores Profesionales",
+    "subtitle": "Meet the coaches who build champions.",
+    "viewAll": "View All Trainers",
+    "experience": "Years Exp.",
+    "rating": "Rating",
+    "clients": "Clients",
+    "certifications": "Certifications",
+    "book": "Book Session",
+    "expertise": "Expertise"
+  },
+  "transformations": {
+    "title": "Historias de Transformacion",
+    "subtitle": "Real members. Real discipline. Real results.",
+    "before": "Before",
+    "after": "After"
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen los Miembros",
+    "subtitle": "Trusted by athletes and everyday warriors."
+  },
+  "membership": {
+    "title": "Planes de Membresia",
+    "subtitle": "Select the force that fits your ambition.",
+    "popular": "Mas Popular",
+    "per": "per",
+    "month": "month",
+    "features": "Features",
+    "benefits": "Benefits",
+    "select": "Elegir Plan",
+    "compare": "Compare Plans",
+    "checkout": "Checkout",
+    "subscribe": "Subscribe Now",
+    "trial": "7-day free trial",
+    "success": "Subscription started successfully!",
+    "modalTitle": "Complete Subscription",
+    "modalDesc": "Confirm your plan and start training today.",
+    "name": "Full Name",
+    "email": "Email",
+    "card": "Card Number",
+    "confirm": "Confirm & Pay"
+  },
+  "gallery": {
+    "title": "Galeria",
+    "subtitle": "Inside the Iron Force experience."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Answers to common questions.",
+    "items": {
+      "q1": "Do you offer a free trial?",
+      "a1": "Yes. New members can start a 7-day free trial on Premium and Elite plans.",
+      "q2": "Can I freeze my membership?",
+      "a2": "Premium and Elite members can freeze their plan for up to 30 days per year.",
+      "q3": "Are personal trainers included?",
+      "a3": "Personal training sessions are included based on your plan tier. Elite includes unlimited PT.",
+      "q4": "What are your operating hours?",
+      "a4": "Elite members enjoy 24/7 access. Standard hours are 5 AM – 11 PM daily."
+    }
+  },
+  "newsletter": {
+    "title": "Mantente en la Arena",
+    "subtitle": "Get training tips, offers, and member updates.",
+    "placeholder": "Enter your email",
+    "cta": "Suscribirse",
+    "success": "You are on the list!"
+  },
+  "footer": {
+    "tagline": "Forja fuerza. Domina la disciplina. Vive poderoso.",
+    "links": "Quick Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "address": "120 Force Avenue, Performance District",
+    "rights": "All rights reserved."
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de Nuevo",
+    "loginSubtitle": "Sign in to your Iron Force account",
+    "registerTitle": "Crear Cuenta",
+    "registerSubtitle": "Start your transformation today",
+    "forgotTitle": "Reset Password",
+    "forgotSubtitle": "We will send a reset link to your email",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "phone": "Phone",
+    "login": "Sign In",
+    "register": "Create Account",
+    "forgot": "Forgot password?",
+    "sendReset": "Send Reset Link",
+    "noAccount": "No account?",
+    "hasAccount": "Already a member?",
+    "demo": "Demo: alex@ironforce.com / member123 or admin@ironforce.com / admin123",
+    "loading": "Please wait...",
+    "successReset": "Reset link sent (mock). Check your inbox.",
+    "error": "Something went wrong"
+  },
+  "dashboard": {
+    "title": "Panel del Miembro",
+    "welcome": "Welcome back",
+    "activeMembership": "Active Membership",
+    "workoutProgress": "Workout Progress",
+    "caloriesBurned": "Calories Burned",
+    "attendance": "Attendance",
+    "tracking": "Workout Tracking",
+    "charts": "Progress Charts",
+    "bmi": "BMI Calculator",
+    "schedule": "Training Schedule",
+    "status": "Membership Status",
+    "height": "Height (cm)",
+    "weight": "Weight (kg)",
+    "calculate": "Calculate BMI",
+    "yourBmi": "Your BMI",
+    "noMembership": "No active plan",
+    "recentWorkouts": "Recent Workouts",
+    "weekly": "Weekly Activity"
+  },
+  "admin": {
+    "title": "Panel de Admin",
+    "totalMembers": "Total Members",
+    "revenue": "Revenue",
+    "activePlans": "Active Plans",
+    "attendance": "Attendance",
+    "manageMembers": "Manage Members",
+    "manageTrainers": "Manage Trainers",
+    "managePrograms": "Manage Programs",
+    "managePlans": "Manage Plans",
+    "users": "Users",
+    "payments": "Payments",
+    "workouts": "Workout Records",
+    "analytics": "Analytics"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "actions": "Actions",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "paid": "Paid",
+    "failed": "Failed",
+    "error404": "Page not found",
+    "error404Desc": "The page you are looking for does not exist.",
+    "goHome": "Go Home"
+  },
+  "legalPages": {
+    "privacyTitle": "Politica de Privacidad",
+    "termsTitle": "Terminos de Servicio",
+    "updated": "Ultima actualizacion",
+    "privacyIntro": "Esta Politica de Privacidad explica como IRON FORCE FITNESS recopila, usa y protege tu informacion al usar nuestro sitio, plataforma de membresia y servicios del gimnasio.",
+    "termsIntro": "Estos Terminos de Servicio rigen el uso de las instalaciones, plataforma digital, membresias y servicios relacionados de IRON FORCE FITNESS.",
+    "back": "Volver al inicio",
+    "privacySections": [
+      {
+        "title": "Information We Collect",
+        "body": "We collect account details (name, email, phone), membership and payment records, workout activity, attendance data, and device information needed to operate the Iron Force Fitness platform."
+      },
+      {
+        "title": "How We Use Your Information",
+        "body": "Your data is used to manage memberships, personalize training plans, process payments, improve our services, send important account notices, and deliver optional marketing updates you agree to receive."
+      },
+      {
+        "title": "Data Sharing",
+        "body": "We do not sell personal information. We may share limited data with trusted payment processors, analytics providers, and service partners who help operate the gym platform under confidentiality obligations."
+      },
+      {
+        "title": "Cookies & Preferences",
+        "body": "We use cookies and local storage to remember language, theme, login session, and favorite workouts. You can clear browser storage at any time to reset these preferences."
+      },
+      {
+        "title": "Data Security",
+        "body": "We apply industry-standard safeguards to protect member data. No method of transmission over the internet is fully secure, so we continuously improve our security practices."
+      },
+      {
+        "title": "Your Rights",
+        "body": "You may request access, correction, or deletion of your account data by contacting hello@ironforce.fitness. Members can also update profile details from their dashboard where available."
+      },
+      {
+        "title": "Contact",
+        "body": "For privacy questions, contact Iron Force Fitness at hello@ironforce.fitness or visit 120 Force Avenue, Performance District."
+      }
+    ],
+    "termsSections": [
+      {
+        "title": "Acceptance of Terms",
+        "body": "By creating an account, purchasing a membership, or using Iron Force Fitness services, you agree to these Terms of Service and our Privacy Policy."
+      },
+      {
+        "title": "Membership & Billing",
+        "body": "Membership plans renew according to the selected billing cycle. Fees are non-refundable except where required by law or explicitly stated in a promotional offer. Failed payments may suspend facility access."
+      },
+      {
+        "title": "Facility Rules",
+        "body": "Members must follow gym safety guidelines, respect trainers and other members, use equipment responsibly, and present valid membership credentials when requested."
+      },
+      {
+        "title": "Health & Risk",
+        "body": "Training involves inherent physical risk. Consult a physician before starting any program. You participate voluntarily and accept responsibility for your health and safety during workouts."
+      },
+      {
+        "title": "Personal Training & Classes",
+        "body": "Session bookings are subject to availability. Late cancellations may forfeit prepaid sessions according to club policy. Elite benefits are tied to an active Elite membership."
+      },
+      {
+        "title": "Account Responsibility",
+        "body": "You are responsible for safeguarding login credentials and for activity under your account. Sharing memberships or accounts is not permitted."
+      },
+      {
+        "title": "Limitation of Liability",
+        "body": "To the maximum extent permitted by law, Iron Force Fitness is not liable for indirect or consequential damages arising from use of the facility, app, or related services."
+      },
+      {
+        "title": "Changes",
+        "body": "We may update these terms periodically. Continued use of the platform after changes constitutes acceptance of the revised terms."
+      }
+    ]
+  },
+  "videos": {
+    "title": "Videos de Entrenamiento",
+    "subtitle": "Mira entrenamientos gratis y motiva tu camino con Iron Force.",
+    "cta": "Unirse a Prueba Gratis",
+    "watch": "Ver en YouTube"
+  }
+}

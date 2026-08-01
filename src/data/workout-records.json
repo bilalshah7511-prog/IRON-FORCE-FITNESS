@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wr1",
+    "userId": "u1",
+    "workoutId": "w1",
+    "workoutTitle": "Iron Foundation Strength",
+    "date": "2026-07-28",
+    "duration": 60,
+    "calories": 450,
+    "completed": true
+  },
+  {
+    "id": "wr2",
+    "userId": "u1",
+    "workoutId": "w2",
+    "workoutTitle": "Inferno HIIT Burn",
+    "date": "2026-07-26",
+    "duration": 45,
+    "calories": 520,
+    "completed": true
+  },
+  {
+    "id": "wr3",
+    "userId": "u1",
+    "workoutId": "w4",
+    "workoutTitle": "Flow & Restore Yoga",
+    "date": "2026-07-24",
+    "duration": 50,
+    "calories": 220,
+    "completed": true
+  },
+  {
+    "id": "wr4",
+    "userId": "u1",
+    "workoutId": "w6",
+    "workoutTitle": "Power Hypertrophy Split",
+    "date": "2026-07-22",
+    "duration": 75,
+    "calories": 480,
+    "completed": true
+  },
+  {
+    "id": "wr5",
+    "userId": "u1",
+    "workoutId": "w3",
+    "workoutTitle": "Forge CrossFit Engine",
+    "date": "2026-07-20",
+    "duration": 55,
+    "calories": 580,
+    "completed": false
+  },
+  {
+    "id": "wr6",
+    "userId": "u2",
+    "workoutId": "w8",
+    "workoutTitle": "Beginner Strength Start",
+    "date": "2026-07-27",
+    "duration": 45,
+    "calories": 300,
+    "completed": true
+  }
+]
